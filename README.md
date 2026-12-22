@@ -27,6 +27,10 @@ A 3D-printed **SCARA (Selective Compliance Assembly Robot Arm)** designed for au
 | Bluetooth `RX` ← Arduino `TX` | `D11` |
 | Spray Relay (`RELAY_PIN`) | `D12` |
 
+
+<img width="360" height="640" alt="arm gif" src="https://github.com/user-attachments/assets/6e9cb335-637a-4b18-8aad-0a77cb15199c" />
+
+
 ## Bluetooth Control Commands
 
 Send these single characters using any Bluetooth Serial app (e.g., *Serial Bluetooth Terminal*):
